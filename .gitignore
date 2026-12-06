@@ -1,0 +1,24 @@
+# Next.js
+node_modules/
+.next/
+out/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Zugangsdaten
+.env
+.env.*
+!.env.example
+
+# Sonstiges
+*.log
+.DS_Store
+
+# KI-Modelle und temporäre Audiodateien
+backend/models/
+backend/uploads/
+backend/*.wav
+backend/*.mp3
